@@ -1,0 +1,39 @@
+<!DOCTYPE CI/CD Notes App>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Notes App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <div class="container glass-panel">
+        <header>
+            <h1>DevOps Notes</h1>
+            <p>CI/CD Pipeline Demo</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <input type="text" id="noteInput" placeholder="Add a new note..." autocomplete="off">
+                <button id="addBtn" class="btn-primary">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                    Add
+                </button>
+            </div>
+            
+            <ul id="notesList" class="notes-list">
+                <!-- Notes will be injected here via JS -->
+            </ul>
+        </main>
+        
+        <footer>
+            <p>Deployed with ❤️ via Jenkins</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
